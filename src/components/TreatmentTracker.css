@@ -1,0 +1,216 @@
+.treatment-screen {
+  padding-bottom: 80px;
+}
+
+.treatment-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px 20px 12px;
+}
+
+.treatment-titles {
+  text-align: center;
+}
+
+.treatment-titles h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 20px;
+  color: #2D3B2D;
+}
+
+.treatment-titles p {
+  font-size: 12px;
+  color: #6B7A6B;
+  margin-top: 2px;
+}
+
+.diagnosis-strip {
+  margin: 0 20px 16px;
+  background: #E8F5E9;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.strip-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2D3B2D;
+}
+
+.strip-sub {
+  font-size: 12px;
+  color: #6B7A6B;
+  margin-top: 4px;
+}
+
+.progress-section {
+  padding: 0 20px 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2D3B2D;
+}
+
+.progress-percent {
+  font-size: 14px;
+  font-weight: 700;
+  color: #4A7C59;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #E0E0E0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4A7C59;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2D3B2D;
+  padding: 0 20px;
+  margin-bottom: 8px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  border: 2px solid #4A7C59;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: white;
+}
+
+.checkbox.checked {
+  background: #4A7C59;
+  border-color: #4A7C59;
+}
+
+.task-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.task-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2D3B2D;
+}
+
+.task-sub {
+  font-size: 12px;
+  color: #6B7A6B;
+}
+
+.task-badge {
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 20px;
+  margin-bottom: 16px;
+}
+
+.history-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.history-date {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4A7C59;
+  background: #E8F5E9;
+  padding: 4px 8px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.history-event {
+  flex: 1;
+  font-size: 13px;
+  color: #2D3B2D;
+}
+
+.history-badge {
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.recover-btn {
+  display: block;
+  width: calc(100% - 40px);
+  margin: 0 20px 16px;
+  height: 48px;
+  background: #4A7C59;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tip-card-treatment {
+  margin: 0 20px 12px;
+  background: #FFF8EC;
+  border-radius: 12px;
+  padding: 14px 16px;
+}

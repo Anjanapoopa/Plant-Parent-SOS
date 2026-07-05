@@ -1,0 +1,134 @@
+.library {
+  padding-bottom: 80px;
+}
+
+.header {
+  padding: 48px 20px 12px;
+}
+
+.header h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  color: #2D3B2D;
+}
+
+.header p {
+  font-size: 14px;
+  color: #6B7A6B;
+  margin-top: 4px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  padding: 0 20px;
+  margin-bottom: 12px;
+}
+
+.search-bar {
+  flex: 1;
+  height: 44px;
+  border-radius: 22px;
+  border: 1px solid #E0E0E0;
+  padding: 0 16px;
+  font-size: 14px;
+  background: white;
+  outline: none;
+}
+
+.filter-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #E0E0E0;
+  background: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  padding: 0 20px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid #8FB996;
+  color: #4A7C59;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: #4A7C59;
+  color: white;
+  border-color: #4A7C59;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+.plant-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.plant-photo {
+  height: 120px;
+  background: #C8D9C0;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: white;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.plant-info {
+  padding: 10px 12px;
+}
+
+.plant-info h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2D3B2D;
+}
+
+.location {
+  font-size: 11px;
+  color: #6B7A6B;
+  margin-top: 2px;
+}
+
+.days {
+  font-size: 10px;
+  color: #9E9E9E;
+  margin-top: 2px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}

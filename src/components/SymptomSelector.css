@@ -1,0 +1,99 @@
+.symptom-screen {
+  padding-bottom: 80px;
+}
+
+.symptom-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px 20px 12px;
+}
+
+.symptom-titles {
+  text-align: center;
+}
+
+.symptom-titles h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  color: #2D3B2D;
+}
+
+.symptom-titles p {
+  font-size: 13px;
+  color: #6B7A6B;
+  margin-top: 4px;
+}
+
+.plant-strip {
+  margin: 0 auto 16px;
+  width: fit-content;
+  background: #4A7C59;
+  color: white;
+  font-size: 13px;
+  padding: 8px 20px;
+  border-radius: 20px;
+}
+
+.symptom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding: 0 20px;
+}
+
+.symptom-tile {
+  background: white;
+  border-radius: 16px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.symptom-tile.selected {
+  background: #E8F5E9;
+  border-color: #4A7C59;
+}
+
+.symptom-emoji {
+  font-size: 32px;
+}
+
+.symptom-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2D3B2D;
+  text-align: center;
+}
+
+.symptom-sub {
+  font-size: 11px;
+  color: #6B7A6B;
+  text-align: center;
+}
+
+.find-btn {
+  display: block;
+  width: calc(100% - 40px);
+  margin: 16px 20px;
+  height: 48px;
+  background: #4A7C59;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.find-btn:disabled {
+  background: #B0C4B0;
+  cursor: not-allowed;
+}
